@@ -44,6 +44,7 @@ La última versión compilada / zip estará disponible aquí:
 
 ```bash
 python main.py
+```
 
 
 🤝 Contribuciones
